@@ -1,0 +1,20 @@
+dubbo:
+  registry:
+    register-mode: instance
+  protocol:
+    name: tri
+    port: 50053
+  application:
+    name: dolphin
+    logger: slf4j
+    serialization:
+      # 关闭严格检查
+      check-status: DISABLE
+spring:
+  profiles:
+    active: ${ENV:dev}
+server:
+  port: 8082
+wechat:
+  third:
+    token: KJhdue92348943hfru8hrrfxcvd
