@@ -20,6 +20,6 @@ public class AuthorizationInfoProcessorImpl implements AuthorizationInfoProcesso
     @Override
     public String process(AuthorizationInfoMessage message) {
         log.info("AuthorizationInfoProcessorImpl.process,message:{}", message);
-        return "";
+        return "success";
     }
 }

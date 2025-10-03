@@ -20,6 +20,6 @@ public class VerifyTicketProcessorImpl implements VerifyTicketProcessor {
     @Override
     public String process(VerifyTicketMessage message) {
         log.info("VerifyTicketProcessorImpl.process,message:{}", message);
-        return "";
+        return "success";
     }
 }
